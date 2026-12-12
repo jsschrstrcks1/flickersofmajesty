@@ -40,32 +40,6 @@
   <script>document.documentElement.classList.remove('no-js');</script>
 
   <!-- Product Schema -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Product",
-    "name": "Mountain Majesty Canvas Print",
-    "description": "Breathtaking fine art photograph of sunrise over the Rocky Mountains, available as museum-quality canvas prints, framed prints, and metal prints. Perfect for living rooms, offices, and nature enthusiasts.",
-    "image": [
-      "https://www.flickersofmajesty.com/images/products/mountain-majesty-main.webp",
-      "https://www.flickersofmajesty.com/images/products/mountain-majesty-detail.webp",
-      "https://www.flickersofmajesty.com/images/products/mountain-majesty-room.webp"
-    ],
-    "brand": {
-      "@type": "Brand",
-      "name": "Flickers of Majesty"
-    },
-    "offers": {
-      "@type": "AggregateOffer",
-      "lowPrice": "49.00",
-      "highPrice": "599.00",
-      "priceCurrency": "USD",
-      "availability": "https://schema.org/InStock",
-      "url": "https://www.flickersofmajesty.com/products/mountain-majesty/"
-    },
-    "category": "Fine Art Photography > Landscape > Mountain"
-  }
-  </script>
 
   <!-- Breadcrumb Schema -->
   <script type="application/ld+json">
@@ -169,13 +143,31 @@
           </p>
 
           <!-- Price Display -->
-          <div class="price-display">
+          <div class="price-display" hidden aria-hidden="true">
             <p class="price-starting">Starting at</p>
             <p class="price-current" id="current-price">$49</p>
           </div>
 
           <!-- Product Options - Snipcart Ready -->
-          <div class="product-options">
+    <!-- PROVENANCE NOTICE (2026-10-08). Every photograph on this site is a
+         third-party stock image, not the owner's work, so nothing here may be
+         offered for sale. The schema.org Product offer was REMOVED, and the price
+         display, the format/size options and the add-to-cart control are hidden
+         rather than deleted, so the page stays structurally sound while claiming
+         nothing. See TODO.md: the real photographs go in /images/, and commerce
+         follows them. -->
+    <section class="content-section">
+      <div class="container">
+        <p class="text-center" role="note">
+          <strong>The photograph shown is a placeholder, not our work, and the
+          print is not yet for sale.</strong> Real photographs are being prepared;
+          write to <a href="mailto:ken@flickersofmajesty.com">ken@flickersofmajesty.com</a>
+          if you would like to know when they are ready.
+        </p>
+      </div>
+    </section>
+
+          <div class="product-options" hidden aria-hidden="true">
             <div class="option-group">
               <label class="option-label">Print Format</label>
               <div class="option-buttons" role="radiogroup" aria-label="Select print format">
@@ -209,7 +201,7 @@
                   data-item-custom1-name="Format"
                   data-item-custom1-options="Canvas|Metal[+20.00]|Framed[+40.00]"
                   data-item-custom2-name="Size"
-                  data-item-custom2-options="12x8|18x12[+40.00]|24x16[+100.00]|36x24[+200.00]|48x32[+350.00]|60x40[+550.00]">
+                  data-item-custom2-options="12x8|18x12[+40.00]|24x16[+100.00]|36x24[+200.00]|48x32[+350.00]|60x40[+550.00]" hidden aria-hidden="true">
             <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
               <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
             </svg>
