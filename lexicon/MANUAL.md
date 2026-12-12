@@ -8,6 +8,16 @@ A fine-art photography dropship storefront (flickersofmajesty.com) of hand-writt
 
 Every change entry, newest first: what it was for, and what it made possible.
 
+### 20261212-skill-sync-sophos
+
+Task `fan-out-the-sophos-skill-to-the-eleven-repos-whose-copies-dr`.
+
+**Why.** The sophos skill changed at its source (open-claw-stuff@6b00032cc510) and this copy is declared synced.
+
+**Enables.** This repository carries the current sophos skill, byte-identical to its source.
+
+**Untested:** a mirrored skill file; skill-sync verified it byte-identical to the source before staging
+
 ### 20261119-state-machines-skill
 
 Task `state-machines-skill-20261119`.
